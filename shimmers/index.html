@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shimmers - Cake Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="sparkle-icon">✨</span>
+                    <h1>Shimmers</h1>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="#" id="cartBtn" class="cart-link">🛒 Cart <span id="cartCount" class="cart-count">0</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Shimmers</h2>
+            <p>Where Every Bite Sparkles with Sweetness ✨</p>
+            <div class="sparkle-animation"></div>
+        </div>
+    </section>
+
+    <!-- Address Section -->
+    <section class="address-section">
+        <div class="container">
+            <div class="address-card">
+                <h3>📍 Find Us</h3>
+                <p><strong>Shimmers Cake Bakery</strong></p>
+                <p>123 Sweet Street, Bake City, BC 12345</p>
+                <p>📞 +1 (555) 123-4567</p>
+                <p>📧 hello@shimmers.com</p>
+                <p>🕒 Open: Mon-Sun 9 AM - 9 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Our Delicious Categories</h2>
+            <div class="category-grid">
+                <!-- Cakes -->
+                <div class="category-card" onclick="navigateTo('cakes')">
+                    <div class="category-icon">🍰</div>
+                    <h3>Cakes</h3>
+                    <p>Delicious layered creations</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Cookies -->
+                <div class="category-card" onclick="navigateTo('cookies')">
+                    <div class="category-icon">🍪</div>
+                    <h3>Cookies</h3>
+                    <p>Crispy and chewy treats</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="category-card" onclick="navigateTo('snacks')">
+                    <div class="category-icon">🥐</div>
+                    <h3>Snacks</h3>
+                    <p>Bite-sized delights</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="category-card" onclick="navigateTo('desserts')">
+                    <div class="category-icon">🍫</div>
+                    <h3>Desserts</h3>
+                    <p>Sweet ending to your day</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="category-card" onclick="navigateTo('pastries')">
+                    <div class="category-icon">🥧</div>
+                    <h3>Pastries</h3>
+                    <p>Flaky and delicious</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="category-card" onclick="navigateTo('beverages')">
+                    <div class="category-icon">🧃</div>
+                    <h3>Beverages</h3>
+                    <p>Refreshing drinks</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+
+                <!-- Specials -->
+                <div class="category-card" onclick="navigateTo('specials')">
+                    <div class="category-icon">🌟</div>
+                    <h3>Specials</h3>
+                    <p>Limited time favorites</p>
+                    <div class="card-decoration">✨</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Shimmers</h4>
+                    <p>Handcrafted bakery goods made with love and the finest ingredients.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 hello@shimmers.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Monday - Sunday: 9 AM - 9 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shimmers Cake Bakery. All rights reserved. ✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
