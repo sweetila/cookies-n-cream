@@ -3,21 +3,21 @@ const products = {
     cakes: [
         {
             id: 'cake-1',
-            name: 'Old School Chocolate Cake',
-            price: 45,
+            name: 'Old School Chocolate Cake [450g]',
+            price: 510,
             emoji: '🍰',
             sticker: '🍫',
             description: 'Classic chocolate cake with layers of fudgy goodness',
             ingredients: ['Cocoa powder', 'Eggs', 'Butter', 'Flour', 'Sugar'],
             allergens: 'Contains: Eggs, Dairy, Gluten',
-            weights: ['0.5 kg', '1 kg', '1.5 kg'],
+            weights: ['0.45 kg', '1 kg', '1.5 kg'],
             flavors: ['Dark Chocolate', 'Milk Chocolate', 'White Chocolate'],
             addons: ['Chocolate Chips', 'Sprinkles', 'Macarons', 'Gold Leaf']
         },
         {
             id: 'cake-2',
-            name: 'Cookie and Cream Cake',
-            price: 50,
+            name: 'Cookie and Cream Cake [450g]',
+            price: 510,
             emoji: '🍰',
             sticker: '🍪',
             description: 'Smooth vanilla cake filled with crushed cookies and cream',
@@ -29,8 +29,8 @@ const products = {
         },
         {
             id: 'cake-3',
-            name: 'Chocolate Crunch Cake',
-            price: 52,
+            name: 'Chocolate Crunch Cake [450g]',
+            price: 550,
             emoji: '🍰',
             sticker: '✨',
             description: 'Crunchy textured chocolate cake with caramelized coating',
